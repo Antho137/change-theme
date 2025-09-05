@@ -1,0 +1,23 @@
+ .theme {
+    width: 480px;
+    min-height: 100dvh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+            
+h1 {
+    color: royalblue;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+            
+p {
+    width: 320px;
+    font-size: 1.875rem;
+    text-align: center;
+    margin-top: 20px;
+}
